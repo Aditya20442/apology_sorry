@@ -6,18 +6,18 @@ function reveal() {
 
     if (yesClickCount === 1) {
     
-        yesBtn.innerText = "bs7 u doo? 🥺";
+        yesBtn.innerText = "apka betuu hu m? 🥺";
         yesBtn.style.transform = "scale(1.3)";
         yesBtn.style.transition = "transform 0.3s ease";
     } 
     else if (yesClickCount === 2) {
         
-        yesBtn.innerText = "omooo omooo ? ❤️";
+        yesBtn.innerText = "sorry neha ji ? ❤️";
         yesBtn.style.transform = "scale(1.6)";
     } 
     else if (yesClickCount === 3) {
 
-        yesBtn.innerText = "omgg muah eliik 💋✨(wait...)";
+        yesBtn.innerText = "thankuuuuuu malkin ji✨(wait...)";
         yesBtn.style.transform = "scale(1.9)";
         
         yesBtn.disabled = true;
